@@ -1,0 +1,44 @@
+
+TASK-1: Define the Prompt for CRUD Automation
+
+            - Generate a Django model for Product with fields: name, price, stock, category.
+            - Generate a serializer for the model.
+            - Generate basic CRUD views for the model using Django REST Framework.
+            - Specify that the AI should return only structured output, separated by comments for model, serializer, and views.
+
+Prompt: act like a senior python developer who have expierenced in Backend field with Django Framework currntely i am making a e-commerece platform i want to make a api endpoint for the e-commerece platform so you have to give me Django model for the "Product" the typicall schema should be name , price stock, category add validation and type check also make a serializer for the model "Product"
+the response should be structured review your own code for any exceptions 
+
+Follow up : now give me the CRUD api endpoint, for this you must use class based api endpoints and returned response should be structured output add comments also for my knowledge 
+
+TASK-2: Define the Prompt for Query Generation
+
+            - Write a prompt to generate an ORM query to:
+                - Fetch all products with stock > 0 and price < 100.
+                - Sort results by price ascending.
+                - Return only query code without explanation.
+
+prompt: act like a senior python developer who have expierenced in Database field so i have the product model serializer and endpoints now you have to make a ORM query for 1) fetch all the product with the stock > 0 and price must should be <100. 2) sort the results intp ascending order by price. the response should only contain code not any explanation review your own code 
+
+TASK-3: Define the Prompt for Test Case Generation
+
+            - Write a prompt to generate unit tests for the Product model:
+
+                - Include at least one test for model validation (e.g., price cannot be negative).
+                - Include one test for a successful creation scenario.
+                - Return tests in Django testing framework format only.
+
+prompt: now act like a you are tester and making test case for my e-commerce platform generate unit case for the product model test validation criteria like price should not negative add one test for successful creation and response should be in Django testing framework format only 
+
+TASK-4 : Define the Prompt for Documentation Generation
+
+            - Write a prompt to generate a README section for the Product API:
+
+                - Include endpoint descriptions for CRUD operations.
+                - Include request parameters and sample JSON responses.
+                - Return output in Markdown format only."
+
+prompt: act like you are the person who introduce this api endpoints and platform to users and developer for that make a Documentation for them you have to make markdown file this file should be must contain at least all descriptions about endpoints the request parameters and sample JSON response 
+
+
+
